@@ -5,6 +5,15 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <PublishAot>true</PublishAot>
+
+    <Product>Vinewood QQMusic File Metadata Fixer</Product>
+    <Title>Vinewood QQMusic File Metadata Fixer</Title>
+    <Company>Advanced Prototype Dynamics</Company>
+    <FileVersion>1.0.2603.0</FileVersion>
+    <Version>1.0.2603.0</Version>
+    <Copyright>Advanced Prototype Dynamics© 2026</Copyright>
+
   </PropertyGroup>
 
   <ItemGroup>

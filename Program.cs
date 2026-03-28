@@ -1,10 +1,22 @@
 ﻿using ATL;
 
-var album = "朔望凝待之庭 Where Roads Are Pledged to Cross";
+Console.WriteLine("Fix QQMusic errornous metadata");
+
+Console.WriteLine("Album: ");
+var album = Console.ReadLine();
+
+Console.WriteLine("Year: ");
+if (!int.TryParse(Console.ReadLine(), out var year))
+{
+    year = DateTime.Now.Year;
+}
+
+Console.Write("Folder: ");
+var path = Console.ReadLine().Trim("\"").ToString();
 
 try
 {
-    var music = Directory.GetFiles(@"F:\tmp\OST32");
+    var music = Directory.GetFiles(path);
     foreach (var f in music)
     {
         var fileName = Path.GetFileName(f);
@@ -17,13 +29,14 @@ try
         var track = new Track(f)
         {
             Title = title,
-            Year = 2026,
+            Year = year,
             Artist = artist,
-            Album = album
+            Album = album,
         };
         track.Save();
 
-        Console.WriteLine($"Title: {title}, Artist: {artist}");
+        Console.WriteLine($"Fixed: {fileName}");
+        Console.WriteLine($"\tYear: {year}, Title: {title}, Artist: {artist}");
     }
 }
 catch (Exception e)
