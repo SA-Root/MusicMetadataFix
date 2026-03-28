@@ -2,10 +2,10 @@
 
 Console.WriteLine("Fix QQMusic errornous metadata");
 
-Console.WriteLine("Album: ");
+Console.Write("Album: ");
 var album = Console.ReadLine();
 
-Console.WriteLine("Year: ");
+Console.Write("Year: ");
 if (!int.TryParse(Console.ReadLine(), out var year))
 {
     year = DateTime.Now.Year;
