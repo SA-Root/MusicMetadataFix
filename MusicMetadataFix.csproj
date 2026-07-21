@@ -17,7 +17,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="z440.atl.core" Version="7.11.0" />
+    <PackageReference Include="z440.atl.core" Version="*" />
   </ItemGroup>
 
 </Project>
